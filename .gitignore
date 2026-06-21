@@ -1,0 +1,31 @@
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+*.log
+
+# PHP Session files
+*.sess
+
+# Node modules (if any)
+node_modules/
+npm-debug.log
+
+# Environment variables
+.env
+.env.local
+
+# Database backups (optional - uncomment if needed)
+# *.sql
+
+# Temporary files
+tmp/
+temp/
